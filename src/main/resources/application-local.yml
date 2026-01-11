@@ -1,0 +1,19 @@
+DB_HOST: localhost
+DB_PORT: 5432
+DB_NAME: catalog_db
+DB_USERNAME: catalog_user
+DB_PASSWORD: catalog_pass
+SQL_INIT_MODE: always
+
+spring:
+  docker:
+    compose:
+      enabled: true
+      file: compose.yml
+
+logging:
+  level:
+    root: INFO
+    com.muntoni.reactive.demo.catalog: DEBUG
+    io.r2dbc: DEBUG
+    org.springframework.data.r2dbc: DEBUG

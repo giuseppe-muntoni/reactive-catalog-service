@@ -1,0 +1,13 @@
+DB_HOST: unused
+DB_NAME: unused
+DB_USERNAME: unused
+DB_PASSWORD: unused
+
+SQL_INIT_MODE: always
+
+logging:
+  level:
+    root: INFO
+    com.muntoni.reactive.demo.catalog: DEBUG
+    io.r2dbc: DEBUG
+    org.springframework.data.r2dbc: DEBUG
